@@ -1,0 +1,7 @@
+{
+  "error": {
+    "type": "AUTHENTICATION_FAILED",
+    "message": "Invalid API key provided",
+    "status": 401
+  }
+}

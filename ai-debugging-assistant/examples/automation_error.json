@@ -1,0 +1,12 @@
+{
+  "error": {
+    "type": "AUTOMATION_CONFLICT",
+    "message": "Record update failed due to circular dependency between automations.",
+    "status": 400,
+    "details": {
+      "automation_ids": ["auto_123", "auto_456"],
+      "field": "status",
+      "hint": "Check conditions and actions that update the same field in a loop."
+    }
+  }
+}
